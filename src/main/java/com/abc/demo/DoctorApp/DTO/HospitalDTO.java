@@ -5,7 +5,8 @@ public class HospitalDTO {
     private Integer hospitalId;
     private String hospitalName;
     private String hospitalLocation;
-    private string name;
+    private String name;
+
     public HospitalDTO() {
     }
 
@@ -31,5 +32,13 @@ public class HospitalDTO {
 
     public void setHospitalLocation(String hospitalLocation) {
         this.hospitalLocation = hospitalLocation;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
     }
 }
